@@ -1,0 +1,117 @@
+{
+ "parts": {
+  "front_bottom": {
+   "size_mm": [
+    244.0,
+    118.5,
+    13.0
+   ],
+   "volume_cm3": 140.1,
+   "triangles": 5150,
+   "genus": 2
+  },
+  "front_leg_left": {
+   "size_mm": [
+    19.9,
+    146.0,
+    13.0
+   ],
+   "volume_cm3": 26.1,
+   "triangles": 1672,
+   "genus": 1
+  },
+  "front_leg_right": {
+   "size_mm": [
+    19.9,
+    146.0,
+    13.0
+   ],
+   "volume_cm3": 26.1,
+   "triangles": 1788,
+   "genus": 1
+  },
+  "front_top": {
+   "size_mm": [
+    244.0,
+    108.5,
+    13.0
+   ],
+   "volume_cm3": 185.7,
+   "triangles": 4318,
+   "genus": 2
+  },
+  "back_lower": {
+   "size_mm": [
+    244.0,
+    181.0,
+    8.4
+   ],
+   "volume_cm3": 92.0,
+   "triangles": 4400,
+   "genus": 6
+  },
+  "back_upper": {
+   "size_mm": [
+    244.0,
+    180.0,
+    6.0
+   ],
+   "volume_cm3": 113.0,
+   "triangles": 4450,
+   "genus": 6
+  },
+  "shelf": {
+   "size_mm": [
+    150.0,
+    9.0,
+    7.0
+   ],
+   "volume_cm3": 9.0,
+   "triangles": 1312,
+   "genus": 2
+  },
+  "puck": {
+   "size_mm": [
+    10.0,
+    10.0,
+    6.2
+   ],
+   "volume_cm3": 0.4,
+   "triangles": 1152,
+   "genus": 1
+  },
+  "test_coupon": {
+   "size_mm": [
+    34.0,
+    110.0,
+    13.0
+   ],
+   "volume_cm3": 37.7,
+   "triangles": 1308,
+   "genus": 0
+  }
+ },
+ "front_split": {
+  "largest_overlap_mm3": 0.0,
+  "missing_mm3": 156.5,
+  "extra_mm3": 0.0
+ },
+ "back_split": {
+  "largest_overlap_mm3": 0.0,
+  "missing_mm3": 0.0,
+  "extra_mm3": 0.0
+ },
+ "front_vs_back_overlap_mm3": 0.0,
+ "shelf_vs_front_overlap_mm3": 0.0,
+ "joint_walls_mm": {
+  "J1_to_bottom_keyhole": 2.0,
+  "leg_recess_to_middle_keyhole_bottom": 16.3,
+  "leg_recess_to_middle_keyhole_top": 23.3,
+  "J2_to_top_keyhole": 3.0,
+  "J1_to_leg_insert_hole": 6.1,
+  "J2_to_leg_insert_hole": 8.9,
+  "recess_floor_to_insert_hole_bottom_z": 1.0,
+  "back_split_to_nearest_screw": 57.1
+ },
+ "all_checks_pass": true
+}

@@ -1,0 +1,158 @@
+{
+ "project": "coop_door_adapter",
+ "exit": 0,
+ "file": "coop_door_adapter.3mf",
+ "notes": [],
+ "layout_check": [
+  {
+   "plate": 1,
+   "name": "Fit test",
+   "outline_to_strip_mm": 79.8,
+   "brim_to_tower_area_mm": 60.3,
+   "brim_to_bed_edge_mm": 50.0,
+   "brim_to_brim_mm": 14.0
+  },
+  {
+   "plate": 2,
+   "name": "Front plate: bottom and legs",
+   "outline_to_strip_mm": 45.1,
+   "brim_to_tower_area_mm": 25.5,
+   "brim_to_bed_edge_mm": 1.0,
+   "brim_to_brim_mm": 2.6
+  },
+  {
+   "plate": 3,
+   "name": "Front plate: top, shelf, pucks",
+   "outline_to_strip_mm": 72.0,
+   "brim_to_tower_area_mm": 62.2,
+   "brim_to_bed_edge_mm": 1.0,
+   "brim_to_brim_mm": 2.0
+  },
+  {
+   "plate": 4,
+   "name": "Back frame: lower",
+   "outline_to_strip_mm": 48.0,
+   "brim_to_tower_area_mm": 28.0,
+   "brim_to_bed_edge_mm": 1.0,
+   "brim_to_brim_mm": null
+  },
+  {
+   "plate": 5,
+   "name": "Back frame: upper",
+   "outline_to_strip_mm": 49.0,
+   "brim_to_tower_area_mm": 29.0,
+   "brim_to_bed_edge_mm": 1.0,
+   "brim_to_brim_mm": null
+  }
+ ],
+ "changed_from_stock": [
+  "bottom_shell_layers",
+  "brim_type",
+  "enable_wrapping_detection",
+  "sparse_infill_density",
+  "sparse_infill_pattern",
+  "wall_generator",
+  "wall_loops",
+  "eng_plate_temp",
+  "eng_plate_temp_initial_layer",
+  "hot_plate_temp",
+  "hot_plate_temp_initial_layer",
+  "textured_plate_temp",
+  "textured_plate_temp_initial_layer"
+ ],
+ "plates": [
+  {
+   "plate": 1,
+   "name": "Fit test",
+   "hours": 1.18,
+   "grams": 24.75,
+   "support_used": "false",
+   "objects": [
+    "puck.stl",
+    "puck.stl",
+    "test_coupon.stl"
+   ],
+   "expected": [
+    "puck.stl",
+    "puck.stl",
+    "test_coupon.stl"
+   ],
+   "probe_strip_gap_mm": 75.3
+  },
+  {
+   "plate": 2,
+   "name": "Front plate: bottom and legs",
+   "hours": 5.23,
+   "grams": 119.23,
+   "support_used": "false",
+   "objects": [
+    "front_bottom.stl",
+    "front_leg_left.stl",
+    "front_leg_right.stl"
+   ],
+   "expected": [
+    "front_bottom.stl",
+    "front_leg_left.stl",
+    "front_leg_right.stl"
+   ],
+   "probe_strip_gap_mm": 40.6
+  },
+  {
+   "plate": 3,
+   "name": "Front plate: top, shelf, pucks",
+   "hours": 4.86,
+   "grams": 104.17,
+   "support_used": "false",
+   "objects": [
+    "front_top.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "shelf.stl"
+   ],
+   "expected": [
+    "front_top.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "puck.stl",
+    "shelf.stl"
+   ],
+   "probe_strip_gap_mm": 72.2
+  },
+  {
+   "plate": 4,
+   "name": "Back frame: lower",
+   "hours": 2.54,
+   "grams": 57.44,
+   "support_used": "false",
+   "objects": [
+    "back_lower.stl"
+   ],
+   "expected": [
+    "back_lower.stl"
+   ],
+   "probe_strip_gap_mm": 45.6
+  },
+  {
+   "plate": 5,
+   "name": "Back frame: upper",
+   "hours": 2.96,
+   "grams": 67.68,
+   "support_used": "false",
+   "objects": [
+    "back_upper.stl"
+   ],
+   "expected": [
+    "back_upper.stl"
+   ],
+   "probe_strip_gap_mm": 49.4
+  }
+ ],
+ "plates_as_planned": true
+}

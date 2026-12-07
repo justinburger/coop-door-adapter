@@ -1,0 +1,8 @@
+# manifold3d builds the solids; trimesh checks and writes the STLs; NumPy and Pillow draw the pictures;
+# Matplotlib draws the label text, the section and the plate layout.
+# print/make_plates.py needs none of these: it runs on the system python3.
+manifold3d==3.5.5
+trimesh
+numpy
+pillow
+matplotlib

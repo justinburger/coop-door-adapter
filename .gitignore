@@ -1,0 +1,16 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Bambu Studio's cache, its last-slice report and the flattened presets make_plates.py writes on every run
+print/.bbl-data/
+print/result.json
+print/settings/
+
+# Generated pictures (the ones the README uses are copied to docs/img/)
+cad/out/*.png
+print/*.png
+
+# macOS
+.DS_Store
